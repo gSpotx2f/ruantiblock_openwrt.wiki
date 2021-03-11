@@ -7,9 +7,9 @@
 
 **2. Скачивание файлов и установка прав доступа:**
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.0-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/ruantiblock_openwrt/master/packages/19.07/ruantiblock-mod-py_0.9.0-1_all.ipk
-    opkg install /tmp/ruantiblock-mod-py_0.9.0-1_all.ipk
-    rm /tmp/ruantiblock-mod-py_0.9.0-1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/ruantiblock_openwrt/master/packages/19.07/ruantiblock-mod-py_0.9.0-2_all.ipk
+    opkg install /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
+    rm /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
 
 **3. Включение модуля:**
 
