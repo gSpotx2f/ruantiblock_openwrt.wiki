@@ -13,12 +13,12 @@
 
 **3. Включение модуля:**
 
-    uci set ruantiblock.config.bllist_module="/usr/bin/ruab_parser.py"
+    uci set ruantiblock.config.bllist_module="/usr/libexec/ruantiblock/ruab_parser.py"
     uci commit ruantiblock
 
 **4. Вывод статуса:**
 
-В выводе статуса можно увидеть используемый модуль (`BLLIST_MODULE: /usr/bin/ruab_parser.py`):
+В выводе статуса можно увидеть используемый модуль (`BLLIST_MODULE: /usr/libexec/ruantiblock/ruab_parser.py`):
 
     /usr/bin/ruantiblock status
 
