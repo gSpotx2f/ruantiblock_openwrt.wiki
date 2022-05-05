@@ -31,7 +31,7 @@
 
 **4.  Перезагрузка роутера.**
 
-После перезагрузки можно проверить работоспособность https-dns-proxy здесь: https://dnsleaktest.com.
+После перезагрузки можно проверить работоспособность https-dns-proxy здесь: [https://dnsleaktest.com](https://dnsleaktest.com).
 
 
 Раздел https-dns-proxy в руководстве OpenWrt: https://openwrt.org/docs/guide-user/services/dns/doh_dnsmasq_https-dns-proxy.
