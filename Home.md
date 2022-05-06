@@ -86,18 +86,18 @@ Ruantiblock - решение для обхода блокировок (при п
 
     uci set ruantiblock.config.ipset_clear_sets="1"
 
-+   **Режим фильтра хостов (ALOWED_HOSTS_MODE=0):**
++   **Режим фильтра хостов (ALLOWED_HOSTS_MODE=0):**
 
-Параметр позволяет ограничить хосты, которым разрешено обходить блокировки. Может иметь три значения: 0 - выключено (все хосты обходят блокировки); 1 - обход блокировок работает только для хостов указанных в переменной `ALOWED_HOSTS_LIST`; 2 - обход блокировок работает для всех хостов кроме указанных в переменной `ALOWED_HOSTS_LIST`. Изменение режима фильтра хостов:
+Параметр позволяет ограничить хосты, которым разрешено обходить блокировки. Может иметь три значения: 0 - выключено (все хосты обходят блокировки); 1 - обход блокировок работает только для хостов указанных в переменной `ALLOWED_HOSTS_LIST`; 2 - обход блокировок работает для всех хостов кроме указанных в переменной `ALLOWED_HOSTS_LIST`. Изменение режима фильтра хостов:
 
-    uci set ruantiblock.config.alowed_hosts_mode="1"
+    uci set ruantiblock.config.allowed_hosts_mode="1"
 
-+   **Список IP адресов для фильтра хостов (ALOWED_HOSTS_LIST=""):**
++   **Список IP адресов для фильтра хостов (ALLOWED_HOSTS_LIST=""):**
 
 Добавление хостов в список:
 
-    uci add_list ruantiblock.config.alowed_hosts_list="192.168.0.10"
-    uci add_list ruantiblock.config.alowed_hosts_list="192.168.0.15"
+    uci add_list ruantiblock.config.allowed_hosts_list="192.168.0.10"
+    uci add_list ruantiblock.config.allowed_hosts_list="192.168.0.15"
     и т.д.
 
 +   **VPN интерфейс (IF_VPN="tun0"):**
