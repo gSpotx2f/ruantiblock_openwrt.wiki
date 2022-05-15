@@ -16,20 +16,7 @@
     uci commit network
 
 
-**3.  Перехват DNS-трафика клиентов:**
-
-Дополнительно, можно добавить правило файервола для перехвата из локальной сети трафика клиентов, которые используют сторонние DNS-серверы (различные мобильные приложения и пр.).
-
-    uci add firewall redirect
-    uci set firewall.@redirect[-1].src="lan"
-    uci set firewall.@redirect[-1].src_dport="53"
-    uci set firewall.@redirect[-1].target="DNAT"
-    uci set firewall.@redirect[-1].dest_ip="`uci get network.lan.ipaddr|sed 's-/.*$--'`"
-    uci set firewall.@redirect[-1].name="dnsproxy-dns-leaks"
-    uci commit firewall
-
-
-**4.  Перезагрузка роутера.**
+**3.  Перезагрузка роутера.**
 
 После перезагрузки можно проверить работоспособность https-dns-proxy здесь: [https://dnsleaktest.com](https://dnsleaktest.com).
 
