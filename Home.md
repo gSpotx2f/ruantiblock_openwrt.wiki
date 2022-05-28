@@ -12,7 +12,7 @@ Ruantiblock - решение для обхода блокировок (при п
 
 ## Режимы прокси
 
-Доступны два режима проксификации трафика: с использованием сети Tor или клиентского VPN соединения (OpenVPN). Режим прокси определяется парметром `ruantiblock.config.proxy_mode`. `1` - Tor, `2` - VPN. Включение VPN конфигурации:
+Доступны два режима проксификации трафика: с использованием сети [Tor](https://openwrt.org/docs/guide-user/services/tor/client) или клиентского VPN соединения ([OpenVPN](https://openwrt.org/docs/guide-user/services/vpn/openvpn/client-luci), [PPtP](https://openwrt.org/docs/guide-user/services/vpn/pptp/client), [WireGuard](https://openwrt.org/docs/guide-user/services/vpn/wireguard/client)). Режим прокси определяется парметром `ruantiblock.config.proxy_mode`. `1` - Tor, `2` - VPN. Включение VPN конфигурации:
 
     uci set ruantiblock.config.proxy_mode="2"
     uci commit ruantiblock
