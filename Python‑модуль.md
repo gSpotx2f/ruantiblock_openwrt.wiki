@@ -5,11 +5,25 @@
     opkg update
     opkg install python3 python3-setuptools python3-openssl
 
-**2. Скачивание файлов и установка прав доступа:**
+**2. Скачивание файлов и установка:**
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_0.9.4-1_all.ipk
+OpenWrt 19.07:
+
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/19.07/ruantiblock-mod-py_0.9.0-2_all.ipk
+    opkg install /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
+    rm /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
+
+OpenWrt 21.02:
+
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/21.02/ruantiblock-mod-py_0.9.4-1_all.ipk
     opkg install /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk
     rm /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk
+
+OpenWrt >= 22.03:
+
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.4-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_0.9.4-2_all.ipk
+    opkg install /tmp/ruantiblock-mod-py_0.9.4-2_all.ipk
+    rm /tmp/ruantiblock-mod-py_0.9.4-2_all.ipk
 
 **3. Включение модуля:**
 
