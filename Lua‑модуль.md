@@ -10,9 +10,9 @@
 
 **3. Скачивание файлов и установка:**
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_0.9.6-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_0.9.6-0_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_0.9.6-0_all.ipk
-    rm /tmp/ruantiblock-mod-lua_0.9.6-0_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_0.9.7-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_0.9.7-0_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_0.9.7-0_all.ipk
+    rm /tmp/ruantiblock-mod-lua_0.9.7-0_all.ipk
 
 **4. Включение модуля:**
 
