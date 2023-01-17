@@ -10,7 +10,7 @@ luci-app-ruantiblock - web-приложение (служба в термино�
 
 ## Использование
 
-Есть одно замечание по настройкам: опции режимов прокси (Tor и VPN), на вкладке "Настройки", доступны только в выключенном состоянии ruantiblock.
+Есть одно замечание по настройкам: опции режимов прокси (Tor, VPN и прозрачный прокси), на вкладке "Настройки", доступны только в выключенном состоянии ruantiblock.
 
 ![](https://github.com/gSpotx2f/ruantiblock_openwrt/blob/master/screenshots/01.jpg)
 ![](https://github.com/gSpotx2f/ruantiblock_openwrt/blob/master/screenshots/02.jpg)
