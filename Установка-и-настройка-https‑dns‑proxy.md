@@ -10,7 +10,7 @@
 
 **2.  Отключение провайдерских DNS:**
 
-    uci set network.WAN.peerdns='0'
+    uci set network.wan.peerdns='0'
     #Если используется PPPoE:
     uci set network.PPPoE.peerdns='0'
     uci commit network
