@@ -25,9 +25,9 @@ OpenWrt 22.03:
     opkg install /tmp/ruantiblock-mod-py_0.9.7-0_all.ipk
     rm /tmp/ruantiblock-mod-py_0.9.7-0_all.ipk
 
-Snapshot:
+OpenWrt 23.05 и snapshot:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_1.1-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/snapshot/ruantiblock-mod-py_1.1-0_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_1.1-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/23.05/ruantiblock-mod-py_1.1-0_all.ipk
     opkg install /tmp/ruantiblock-mod-py_1.1-0_all.ipk
     rm /tmp/ruantiblock-mod-py_1.1-0_all.ipk
 
