@@ -18,9 +18,9 @@ OpenWrt <= 22.03:
 
 OpenWrt 23.05 и snapshot:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_1.2-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/23.05/ruantiblock-mod-lua_1.2-0_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_1.2-0_all.ipk
-    rm /tmp/ruantiblock-mod-lua_1.2-0_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_1.3-0_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/23.05/ruantiblock-mod-lua_1.3-0_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_1.3-0_all.ipk
+    rm /tmp/ruantiblock-mod-lua_1.3-0_all.ipk
 
 **4. Включение модуля:**
 
