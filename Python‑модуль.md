@@ -7,29 +7,13 @@
 
 **2. Скачивание файлов и установка:**
 
-OpenWrt 19.07:
+OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/19.07/ruantiblock-mod-py_0.9.0-2_all.ipk
-    opkg install /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
-    rm /tmp/ruantiblock-mod-py_0.9.0-2_all.ipk
-
-OpenWrt 21.02:
-
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/21.02/ruantiblock-mod-py_0.9.4-1_all.ipk
-    opkg install /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk
-    rm /tmp/ruantiblock-mod-py_0.9.4-1_all.ipk
-
-OpenWrt 22.03:
-
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_0.9.7-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/22.03/ruantiblock-mod-py_0.9.7-1_all.ipk
-    opkg install /tmp/ruantiblock-mod-py_0.9.7-1_all.ipk
-    rm /tmp/ruantiblock-mod-py_0.9.7-1_all.ipk
-
-OpenWrt 23.05 и snapshot:
-
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_1.3-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/23.05/ruantiblock-mod-py_1.3-2_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_1.3-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_1.3-2_all.ipk
     opkg install /tmp/ruantiblock-mod-py_1.3-2_all.ipk
     rm /tmp/ruantiblock-mod-py_1.3-2_all.ipk
+
+[OpenWrt < 23.05](https://github.com/gSpotx2f/ruantiblock_wiki_v0.9/wiki/Python%E2%80%91%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C)
 
 **3. Включение модуля:**
 
