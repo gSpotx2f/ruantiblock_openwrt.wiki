@@ -40,7 +40,10 @@
               "method": "<METHOD>",
               "password": "<PASSWORD>"
             }
-          ]
+          ],
+          "route": {
+            "auto_detect_interface": true
+          }
         }
 
     В этом примере важна секция `inbounds` с блоком типа **tun** (`"type": "tun"`). Этот блок отвечает за поднятие виртуального сетевого интерфейса `tun1`, на который sing-box будет принимать пакеты локальных клиентов. Секция `outbounds` определяет настройки для соединения с удалённым прокси сервером, через который пойдёт трафик до заблокированных сайтов. В примере - секция для протокола [Shadowsocks](https://sing-box.sagernet.org/configuration/outbound/shadowsocks/) (подстановки \<SERVER\>, \<PORT\>, \<METHOD\>, \<PASSWORD\> необходимо заменить соответствующими параметрами вашего shadowsocks сервера). Примеры секций для других протоколов можно найти в [документации sing-box](https://sing-box.sagernet.org/configuration/outbound/).
