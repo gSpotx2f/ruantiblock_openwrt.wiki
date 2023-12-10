@@ -49,9 +49,12 @@
 
         sing-box --config=/etc/sing-box/config.json check
 
-+   Перезапуск sing-box:
++   Включение и запуск sing-box:
 
-        service sing-box restart
+        uci set sing-box.main.enabled="1"
+        uci commit sing-box
+        service sing-box enable
+        service sing-box start
 
 
 ## 3. Настройка межсетевого экрана:
