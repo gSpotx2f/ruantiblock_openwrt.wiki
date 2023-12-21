@@ -55,6 +55,7 @@
 +   Включение и запуск sing-box:
 
         uci set sing-box.main.enabled="1"
+        uci set sing-box.main.user="root"
         uci commit sing-box
         service sing-box enable
         service sing-box start
