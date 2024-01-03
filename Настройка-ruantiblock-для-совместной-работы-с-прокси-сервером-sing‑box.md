@@ -79,17 +79,17 @@
 
         section_name=$(uci add firewall zone)
         uci batch << EOI
-        set firewall.$section_name.name='sing_box'
-        set firewall.$section_name.input='ACCEPT'
-        set firewall.$section_name.output='ACCEPT'
-        set firewall.$section_name.forward='ACCEPT'
-        set firewall.$section_name.masq='1'
-        add_list firewall.$section_name.network='SING_BOX_TUN'
+        set firewall.${section_name}.name='sing_box'
+        set firewall.${section_name}.input='ACCEPT'
+        set firewall.${section_name}.output='ACCEPT'
+        set firewall.${section_name}.forward='ACCEPT'
+        set firewall.${section_name}.masq='1'
+        add_list firewall.${section_name}.network='SING_BOX_TUN'
         EOI
         section_name=$(uci add firewall forwarding)
         uci batch << EOI
-        set firewall.$section_name.src='lan'
-        set firewall.$section_name.dest='sing_box'
+        set firewall.${section_name}.src='lan'
+        set firewall.${section_name}.dest='sing_box'
         EOI
         uci commit firewall
         service firewall restart
