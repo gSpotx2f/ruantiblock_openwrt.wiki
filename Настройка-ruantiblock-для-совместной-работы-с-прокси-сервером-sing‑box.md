@@ -69,7 +69,6 @@
         set network.SING_BOX_TUN='interface'
         set network.SING_BOX_TUN.proto='none'
         set network.SING_BOX_TUN.device='tun1'
-        set network.SING_BOX_TUN.auto='0'
         set network.SING_BOX_TUN.defaultroute='0'
         set network.SING_BOX_TUN.delegate='0'
         EOI
@@ -98,11 +97,10 @@
 
 ## 4. Настройка ruantiblock
 
-В настройках ruantiblock включаем режим VPN, задаём VPN-интерфейс `tun1`, включаем скрипт проверки маршрута в таблице маршрутизации. В данный момент sing-box не интегрирован в OpenWrt, т.е. не поддерживает настройки в UCI и не выполняет скрипты hotplug.d при включении/выключении своих сетевых интерфейсов. Поэтому для корректной работы ruantiblock будет использовать собственный скрипт (`ruab_route_check`), отслеживающий наличие маршрута VPN, вместо скрипта `/etc/hotplug.d/iface/40-ruantiblock`.
+В настройках ruantiblock включаем режим VPN, задаём VPN-интерфейс `tun1`:
 
         uci set ruantiblock.config.proxy_mode='2'
         uci set ruantiblock.config.if_vpn='tun1'
-        uci set ruantiblock.config.vpn_route_check='1'
         uci commit ruantiblock
         service ruantiblock restart
 
