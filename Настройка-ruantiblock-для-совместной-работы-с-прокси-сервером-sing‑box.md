@@ -71,6 +71,7 @@
         set network.SING_BOX_TUN.device='tun1'
         set network.SING_BOX_TUN.defaultroute='0'
         set network.SING_BOX_TUN.delegate='0'
+        set network.SING_BOX_TUN.auto='1'
         EOI
         uci commit network
         service network restart
