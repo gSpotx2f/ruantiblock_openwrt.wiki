@@ -1,20 +1,22 @@
 Стандартный модуль-парсер, написан на Lua. Необходим для получения и обработки блэклиста из источников: `zapret-info`, `rublacklist`, `antifilter`.
-Зависимости: lua, luasocket, luasec, luabitop, iptool-lua. Дополнительно, для преобразования кириллических доменов в punycode: iconv, idn-lua (https://raw.githubusercontent.com/haste/lua-idn/master/idn.lua) или idn (если не доступен idn-lua).
+Зависимости: lua, luasocket, luasec, luabitop. Дополнительно, для преобразования кириллических доменов в punycode: iconv, idn-lua (https://raw.githubusercontent.com/haste/lua-idn/master/idn.lua) или idn (если не доступен idn-lua).
 
 **2. Установка зависимостей:**
 
     opkg update
     opkg install lua luasocket luasec luabitop iconv idn
-    wget --no-check-certificate -O /usr/lib/lua/iptool.lua https://raw.githubusercontent.com/gSpotx2f/iptool-lua/master/5.1/iptool.lua
+
+idn-lua опционально для преобразования кириллических доменов в punycode:
+
     wget --no-check-certificate -O /usr/lib/lua/idn.lua https://raw.githubusercontent.com/haste/lua-idn/master/idn.lua
 
 **3. Скачивание файлов и установка:**
 
 OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_1.5.0-1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_1.5.0-1_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_1.5.0-1_all.ipk
-    rm /tmp/ruantiblock-mod-lua_1.5.0-1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_1.5.0-2_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_1.5.0-2_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_1.5.0-2_all.ipk
+    rm /tmp/ruantiblock-mod-lua_1.5.0-2_all.ipk
 
 [OpenWrt < 23.05](https://github.com/gSpotx2f/ruantiblock_wiki_v0.9/wiki/Lua%E2%80%91%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C)
 
