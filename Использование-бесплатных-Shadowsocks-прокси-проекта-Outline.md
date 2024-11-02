@@ -34,6 +34,7 @@
 **6. Настройка ruantiblock, конфигурация прозрачного прокси:**
 
     uci set ruantiblock.config.proxy_mode="3"
+    uci set ruantiblock.config.t_proxy_type="0"
     uci set ruantiblock.config.t_proxy_port_tcp="1100"
     uci commit ruantiblock
     /etc/init.d/ruantiblock restart

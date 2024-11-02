@@ -1,4 +1,4 @@
-Прокси сервер [sing-box](https://sing-box.sagernet.org/) поддерживает некоторые популярные протоколы проксификации и обфускации трафика (для обхода продвинутых методов блокировки средствами DPI), в том числе Shadowsocks, VLESS, VMess, Hysteria2, Trojan и прочие. Доступен в репозитории OpenWrt **начиная с версии 23.05.** Для работы в связке с ruantiblock необходимо задать в настройках sing-box создание виртуального сетевого интерфейса для локальных клиентов в секции `inbounds`. Этот тип подключения, по сути, аналогичен VPN туннелю 3-го уровня (OpenVPN, Wireguard, PPTP и пр.). Соответственно, ruantiblock будет настроен в режиме `VPN` с перенаправлением трафика заблокированных хостов на интерфейс sing-box.
+Прокси сервер [sing-box](https://sing-box.sagernet.org/) поддерживает некоторые популярные протоколы проксификации и обфускации трафика (для обхода продвинутых методов блокировки средствами DPI), в том числе Shadowsocks, VLESS, VMess, Hysteria2, Trojan и прочие. Доступен в репозитории OpenWrt **начиная с версии 23.05.**.
 
 
 ## 1. Установка sing-box:
@@ -7,7 +7,9 @@
         opkg install sing-box
 
 
-## 2. Конфигурация sing-box
+## 2.1 Конфигурация sing-box с tun интерфейсом:
+
+Для работы в связке с ruantiblock необходимо задать в настройках sing-box создание виртуального сетевого интерфейса для локальных клиентов в секции `inbounds`. Этот тип подключения, по сути, аналогичен VPN туннелю 3-го уровня (OpenVPN, Wireguard, PPTP и пр.). Соответственно, ruantiblock будет настроен в режиме VPN с перенаправлением трафика заблокированных хостов на интерфейс sing-box.
 
 +   Бэкап стандартного конфига:
 
@@ -52,7 +54,7 @@
 
         sing-box --config=/etc/sing-box/config.json check
 
-+   Включение и запуск sing-box:
+## 2.2 Включение и запуск sing-box:
 
         uci set sing-box.main.enabled="1"
         uci set sing-box.main.user="root"
@@ -61,7 +63,7 @@
         service sing-box start
 
 
-## 3. Настройка межсетевого экрана:
+## 2.3 Настройка межсетевого экрана для режима tun:
 
 Во-первых, необходимо создать новый неуправляемый сетевой интерфейс OpenWrt (`SING_BOX_TUN`) и связать его с виртуальным сетевым интерфейсом sing-box (`tun1`, который был задан в конфиге ранее):
 
@@ -96,7 +98,7 @@
         service firewall restart
 
 
-## 4. Настройка ruantiblock
+## 2.4 Настройка ruantiblock в режиме VPN
 
 В настройках ruantiblock включаем режим VPN, задаём VPN-интерфейс `tun1`:
 
@@ -105,3 +107,67 @@
         uci commit ruantiblock
         service ruantiblock restart
 
+
+## 3.1 Конфигурация sing-box с прозрачным прокси TProxy:
+
+Здесь sing-box будет принимать соединения в качестве локального прозрачного прокси. Ruantiblock будет настроен в режиме прозрачного прокси для заворачивания трафика заблокированных сайтов в sing-box.
+
++   Бэкап стандартного конфига:
+
+        cp /etc/sing-box/config.json /etc/sing-box/config.json.bak
+
++   Создание собственного конфига `/etc/sing-box/config.json`:
+
+        {
+          "log": {
+            "level": "warn"
+          },
+          "inbounds": [
+            {
+              "type": "tproxy",
+              "tag": "tproxy-in",
+              "listen": "0.0.0.0",
+              "listen_port": 1100,
+              "sniff": false
+            },
+          ],
+          "outbounds": [
+            {
+              "type": "shadowsocks",
+              "tag": "ss-out",
+              "server": "<SERVER>",
+              "server_port": <PORT>,
+              "method": "<METHOD>",
+              "password": "<PASSWORD>"
+            }
+          ],
+          "route": {
+            "auto_detect_interface": true
+          }
+        }
+
+    Секция `inbounds` с блоком типа **tproxy** (`"type": "tproxy"`) определяет параметры прозоачного прокси для входящих соединений. Прокси должен принимать соединения на всех адресах (`"listen": "0.0.0.0"`), это необходимо для приёма соединений как удалённых хостов из домашней сети, так и локальных приложений самого роутера. Параметры секции `outbounds` аналогичны описанным в разделе для tun конфигурации выше.
+
++   Проверка созданного конфига:
+
+        sing-box --config=/etc/sing-box/config.json check
+
+
+## 3.2 Включение и запуск sing-box:
+
+        uci set sing-box.main.enabled="1"
+        uci set sing-box.main.user="root"
+        uci commit sing-box
+        service sing-box enable
+        service sing-box start
+
+
+## 3.3 Настройка ruantiblock в режиме прозрачного прокси:
+
+В настройках ruantiblock включаем режим прозрачного прокси, задаём тип прокси `1` (tproxy) и TCP-порт прокси:
+
+        uci set ruantiblock.config.proxy_mode='3'
+        uci set ruantiblock.config.t_proxy_type='1'
+        uci set ruantiblock.config.t_proxy_port_tcp '1100'
+        uci commit ruantiblock
+        service ruantiblock restart

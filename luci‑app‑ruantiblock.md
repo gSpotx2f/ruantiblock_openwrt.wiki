@@ -12,4 +12,4 @@ luci-app-ruantiblock - web-приложение (служба в термино�
 
 См. [здесь...](https://github.com/gSpotx2f/ruantiblock_openwrt/wiki/%D0%95%D1%81%D0%BB%D0%B8-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B7%D0%BD%D0%B8%D0%BA%D0%BB%D0%B8-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B...)
 
-![](https://github.com/gSpotx2f/ruantiblock_openwrt/blob/master/screenshots/03.jpg)
+![](https://github.com/gSpotx2f/ruantiblock_openwrt/blob/master/screenshots/02.jpg)
