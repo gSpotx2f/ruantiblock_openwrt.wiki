@@ -14,9 +14,9 @@ idn-lua опционально для преобразования кирилл�
 
 OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.2-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.2-r1_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_2.1.2-r1_all.ipk
-    rm /tmp/ruantiblock-mod-lua_2.1.2-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.3-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.3-r1_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_2.1.3-r1_all.ipk
+    rm /tmp/ruantiblock-mod-lua_2.1.3-r1_all.ipk
 
 **4. Включение модуля:**
 
