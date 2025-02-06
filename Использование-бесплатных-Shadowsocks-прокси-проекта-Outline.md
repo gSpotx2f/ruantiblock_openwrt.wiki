@@ -11,9 +11,9 @@
 **3. Установка ss_checker:**
 
     opkg update
-    wget --no-check-certificate -O /tmp/ss_checker_1.1.0-1_all.ipk https://github.com/gSpotx2f/packages-openwrt/raw/master/current/ss_checker_1.1.0-1_all.ipk
-    opkg install /tmp/ss_checker_1.1.0-1_all.ipk
-    rm /tmp/ss_checker_1.1.0-1_all.ipk
+    wget --no-check-certificate -O /tmp/ss_checker_1.1.0-r1_all.ipk https://github.com/gSpotx2f/packages-openwrt/raw/master/current/ss_checker_1.1.0-r1_all.ipk
+    opkg install /tmp/ss_checker_1.1.0-r1_all.ipk
+    rm /tmp/ss_checker_1.1.0-r1_all.ipk
 
 **4. Выбор сервера Outline:**
 
