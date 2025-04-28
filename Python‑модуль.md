@@ -9,9 +9,9 @@
 
 OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_2.1.5-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_2.1.5-r1_all.ipk
-    opkg install /tmp/ruantiblock-mod-py_2.1.5-r1_all.ipk
-    rm /tmp/ruantiblock-mod-py_2.1.5-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_2.1.6-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_2.1.6-r1_all.ipk
+    opkg install /tmp/ruantiblock-mod-py_2.1.6-r1_all.ipk
+    rm /tmp/ruantiblock-mod-py_2.1.6-r1_all.ipk
 
 **3. Включение модуля:**
 
