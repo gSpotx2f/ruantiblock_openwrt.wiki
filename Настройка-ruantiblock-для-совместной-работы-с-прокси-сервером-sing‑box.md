@@ -104,6 +104,14 @@
 
         uci set ruantiblock.config.proxy_mode='2'
         uci set ruantiblock.config.if_vpn='tun1'
+
+Также, если необходимо, для пользовательских списков (на примере list1):
+
+        uci set ruantiblock.list1.u_proxy_mode='2'
+        uci set ruantiblock.list1.u_if_vpn='tun1'
+
+Применение настроек:
+
         uci commit ruantiblock
         service ruantiblock restart
 
@@ -168,6 +176,15 @@
 
         uci set ruantiblock.config.proxy_mode='3'
         uci set ruantiblock.config.t_proxy_type='1'
-        uci set ruantiblock.config.t_proxy_port_tcp '1100'
+        uci set ruantiblock.config.t_proxy_port_tcp='1100'
+
+Также, если необходимо, для пользовательских списков (на примере list1):
+
+        uci set ruantiblock.list1.u_proxy_mode='3'
+        uci set ruantiblock.list1.u_t_proxy_type='1'
+        uci set ruantiblock.list1.u_t_proxy_port_tcp='1100'
+
+Применение настроек:
+
         uci commit ruantiblock
         service ruantiblock restart
