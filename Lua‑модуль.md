@@ -6,17 +6,13 @@
     opkg update
     opkg install lua luasocket luasec luabitop iconv idn
 
-idn-lua опционально для преобразования кириллических доменов в punycode:
-
-    wget --no-check-certificate -O /usr/lib/lua/idn.lua https://raw.githubusercontent.com/haste/lua-idn/master/idn.lua
-
 **3. Скачивание файлов и установка:**
 
 OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.6-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.6-r1_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_2.1.6-r1_all.ipk
-    rm /tmp/ruantiblock-mod-lua_2.1.6-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.7-r1_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk
+    rm /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk
 
 **4. Включение модуля:**
 
