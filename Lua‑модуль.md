@@ -10,9 +10,9 @@
 
 OpenWrt >= 23.05:
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.7-r1_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk
-    rm /tmp/ruantiblock-mod-lua_2.1.7-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.8-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-lua_2.1.8-r1_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_2.1.8-r1_all.ipk
+    rm /tmp/ruantiblock-mod-lua_2.1.8-r1_all.ipk
 
 **4. Включение модуля:**
 
