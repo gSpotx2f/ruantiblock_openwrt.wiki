@@ -3,8 +3,15 @@
 
 ## 1. Установка xray:
 
-        opkg update
-        opkg install xray-core
+_OpenWrt >= 25.12:_
+
+    apk update
+    apk add xray-core
+
+_OpenWrt <= 24.10:_
+
+    opkg update
+    opkg install xray-core
 
 ## 2.1 Конфигурация xray с прозрачным прокси для приёма входящих соединений:
 

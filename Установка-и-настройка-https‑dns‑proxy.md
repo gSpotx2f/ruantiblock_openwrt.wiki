@@ -1,9 +1,22 @@
 **1.  Установка https-dns-proxy:**
 
+_OpenWrt >= 25.12:_
+
+    apk update
+    apk add https-dns-proxy
+
+_OpenWrt <= 24.10:_
+
     opkg update
     opkg install https-dns-proxy
 
 В процессе установки будет автоматически настроен dnsmasq, поэтому дополнительных манипуляций не требуется. По умолчанию, используются два провайдера: Google и Cloudflare, т.е. работают 2 экземпляра https-dns-proxy. Второй можно отключить удалив соответствующую секцию в `/etc/config/https-dns-proxy`. LuCI приложение (luci-app-https-dns-proxy) имеет пресеты для нескольких дополнительных провайдеров, установка:
+
+_OpenWrt >= 25.12:_
+
+    apk add luci-app-https-dns-proxy
+
+_OpenWrt <= 24.10:_
 
     opkg install luci-app-https-dns-proxy
 

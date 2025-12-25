@@ -3,9 +3,15 @@
 
 ## 1. Установка sing-box:
 
-        opkg update
-        opkg install sing-box
+_OpenWrt >= 25.12:_
 
+    apk update
+    apk add sing-box
+
+_OpenWrt <= 24.10:_
+
+    opkg update
+    opkg install sing-box
 
 ## 2.1 Конфигурация sing-box с tun интерфейсом:
 

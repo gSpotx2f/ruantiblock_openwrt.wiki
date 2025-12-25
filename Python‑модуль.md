@@ -2,14 +2,27 @@
 
 **1. Установка зависимостей:**
 
+_OpenWrt >= 25.12:_
+
+    apk update
+    apk add python3 python3-setuptools python3-openssl
+
+_OpenWrt <= 24.10:_
+
     opkg update
     opkg install python3 python3-setuptools python3-openssl
 
 **2. Скачивание файлов и установка:**
 
-OpenWrt >= 23.05:
+_OpenWrt >= 25.12:_
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_2.1.10-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/current/ruantiblock-mod-py_2.1.10-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py-2.1.10-r1.apk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/25.12/ruantiblock-mod-py-2.1.10-r1.apk
+    apk --allow-untrusted add /tmp/ruantiblock-mod-py-2.1.10-r1.apk
+    rm /tmp/ruantiblock-mod-py-2.1.10-r1.apk
+
+_OpenWrt <= 24.10:_
+
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-py_2.1.10-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/24.10/ruantiblock-mod-py_2.1.10-r1_all.ipk
     opkg install /tmp/ruantiblock-mod-py_2.1.10-r1_all.ipk
     rm /tmp/ruantiblock-mod-py_2.1.10-r1_all.ipk
 
