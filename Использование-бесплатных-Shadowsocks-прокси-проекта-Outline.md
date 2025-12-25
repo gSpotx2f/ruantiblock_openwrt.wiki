@@ -4,37 +4,37 @@
 
 _OpenWrt >= 25.12:_
 
-        apk add shadowsocks-libev-ss-local shadowsocks-libev-ss-redir shadowsocks-libev-ss-rules shadowsocks-libev-ss-tunnel shadowsocks-libev-config
+    apk add shadowsocks-libev-ss-local shadowsocks-libev-ss-redir shadowsocks-libev-ss-rules shadowsocks-libev-ss-tunnel shadowsocks-libev-config
 
 _OpenWrt <= 24.10:_
 
-        opkg install shadowsocks-libev-ss-local shadowsocks-libev-ss-redir shadowsocks-libev-ss-rules shadowsocks-libev-ss-tunnel shadowsocks-libev-config
+    opkg install shadowsocks-libev-ss-local shadowsocks-libev-ss-redir shadowsocks-libev-ss-rules shadowsocks-libev-ss-tunnel shadowsocks-libev-config
 
 **2. Установка приложения для web-интерфейса luci-app-shadowsocks-libev:**
 
 _OpenWrt >= 25.12:_
 
-        apk add luci-app-shadowsocks-libev
+    apk add luci-app-shadowsocks-libev
 
 _OpenWrt <= 24.10:_
 
-        opkg install luci-app-shadowsocks-libev
+    opkg install luci-app-shadowsocks-libev
 
 **3. Установка ss_checker:**
 
 _OpenWrt >= 25.12:_
 
-        apk update
-        wget --no-check-certificate -O /tmp/ss_checker-1.1.0-r1.apk https://github.com/gSpotx2f/packages-openwrt/raw/master/25.12/ss_checker-1.1.0-r1.apk
-        apk --allow-untrusted add /tmp/ss_checker-1.1.0-r1.apk
-        rm /tmp/ss_checker-1.1.0-r1.apk
+    apk update
+    wget --no-check-certificate -O /tmp/ss_checker-1.1.0-r1.apk https://github.com/gSpotx2f/packages-openwrt/raw/master/25.12/ss_checker-1.1.0-r1.apk
+    apk --allow-untrusted add /tmp/ss_checker-1.1.0-r1.apk
+    rm /tmp/ss_checker-1.1.0-r1.apk
 
 _OpenWrt <= 24.10:_
 
-        opkg update
-        wget --no-check-certificate -O /tmp/ss_checker_1.1.0-r1_all.ipk https://github.com/gSpotx2f/packages-openwrt/raw/master/24.10/ss_checker_1.1.0-r1_all.ipk
-        opkg install /tmp/ss_checker_1.1.0-r1_all.ipk
-        rm /tmp/ss_checker_1.1.0-r1_all.ipk
+    opkg update
+    wget --no-check-certificate -O /tmp/ss_checker_1.1.0-r1_all.ipk https://github.com/gSpotx2f/packages-openwrt/raw/master/24.10/ss_checker_1.1.0-r1_all.ipk
+    opkg install /tmp/ss_checker_1.1.0-r1_all.ipk
+    rm /tmp/ss_checker_1.1.0-r1_all.ipk
 
 **4. Выбор сервера Outline:**
 
