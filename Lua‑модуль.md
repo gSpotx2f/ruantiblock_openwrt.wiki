@@ -17,15 +17,15 @@ _OpenWrt <= 24.10:_
 
 _OpenWrt >= 25.12:_
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua-2.1.11-r1.apk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/25.12/ruantiblock-mod-lua-2.1.11-r1.apk
-    apk --allow-untrusted add /tmp/ruantiblock-mod-lua-2.1.11-r1.apk
-    rm /tmp/ruantiblock-mod-lua-2.1.11-r1.apk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua-2.1.12-r1.apk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/25.12/ruantiblock-mod-lua-2.1.12-r1.apk
+    apk --allow-untrusted add /tmp/ruantiblock-mod-lua-2.1.12-r1.apk
+    rm /tmp/ruantiblock-mod-lua-2.1.12-r1.apk
 
 _OpenWrt <= 24.10:_
 
-    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.11-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/24.10/ruantiblock-mod-lua_2.1.11-r1_all.ipk
-    opkg install /tmp/ruantiblock-mod-lua_2.1.11-r1_all.ipk
-    rm /tmp/ruantiblock-mod-lua_2.1.11-r1_all.ipk
+    wget --no-check-certificate -O /tmp/ruantiblock-mod-lua_2.1.12-r1_all.ipk https://raw.githubusercontent.com/gSpotx2f/packages-openwrt/master/24.10/ruantiblock-mod-lua_2.1.12-r1_all.ipk
+    opkg install /tmp/ruantiblock-mod-lua_2.1.12-r1_all.ipk
+    rm /tmp/ruantiblock-mod-lua_2.1.12-r1_all.ipk
 
 **3. Включение модуля:**
 
